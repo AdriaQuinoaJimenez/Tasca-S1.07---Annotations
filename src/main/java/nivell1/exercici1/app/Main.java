@@ -1,8 +1,8 @@
-package nivell1.app;
+package nivell1.exercici1.app;
 
-import nivell1.model.Treballador;
-import nivell1.model.TreballadorOnline;
-import nivell1.model.TreballadorPresencial;
+import nivell1.exercici1.model.Treballador;
+import nivell1.exercici1.model.TreballadorOnline;
+import nivell1.exercici1.model.TreballadorPresencial;
 
 public class Main {
     public static void main(String[] args) {

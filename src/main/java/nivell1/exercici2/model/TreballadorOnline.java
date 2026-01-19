@@ -1,6 +1,6 @@
-package nivell1.model;
+package nivell1.exercici2.model;
 
-public class TreballadorOnline extends Treballador{
+public class TreballadorOnline extends Treballador {
     private static final double INTERNET_PLAN = 35.99;
 
     public TreballadorOnline(String name, String surname, double hourlyRate) {
@@ -10,5 +10,11 @@ public class TreballadorOnline extends Treballador{
     @Override
     public double calcularSou(int workedHours){
         return (workedHours * hourlyRate) + INTERNET_PLAN;
+    }
+
+    @Deprecated
+    public double calculateInternetPlan(int workedHours){
+        double priceInternetPlan = 1.95;
+        return (workedHours * priceInternetPlan);
     }
 }

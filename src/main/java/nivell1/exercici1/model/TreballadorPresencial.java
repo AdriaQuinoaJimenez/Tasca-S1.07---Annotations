@@ -1,7 +1,7 @@
-package nivell1.model;
+package nivell1.exercici1.model;
 
 public class TreballadorPresencial extends Treballador{
-    private static double benzina = 70.95;
+    private static double BENZINA = 70.95;
 
     public TreballadorPresencial(String name, String surname, double hourlyRate) {
         super(name, surname, hourlyRate);
@@ -9,6 +9,6 @@ public class TreballadorPresencial extends Treballador{
 
     @Override
     public double calcularSou(int workedHours){
-        return (workedHours * hourlyRate) + benzina;
+        return (workedHours * hourlyRate) + BENZINA;
     }
 }

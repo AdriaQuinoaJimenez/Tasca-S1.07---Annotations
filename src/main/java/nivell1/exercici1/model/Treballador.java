@@ -1,4 +1,4 @@
-package nivell1.model;
+package nivell1.exercici1.model;
 
 public class Treballador {
     private String name;

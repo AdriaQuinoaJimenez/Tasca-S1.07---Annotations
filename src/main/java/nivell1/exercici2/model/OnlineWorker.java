@@ -1,14 +1,14 @@
 package nivell1.exercici2.model;
 
-public class TreballadorOnline extends Treballador {
+public class OnlineWorker extends Worker{
     private static final double INTERNET_PLAN = 35.99;
 
-    public TreballadorOnline(String name, String surname, double hourlyRate) {
+    public OnlineWorker(String name, String surname, double hourlyRate) {
         super(name, surname, hourlyRate);
     }
 
     @Override
-    public double calcularSou(int workedHours){
+    public double calculateSalary(int workedHours){
         return (workedHours * hourlyRate) + INTERNET_PLAN;
     }
 
